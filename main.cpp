@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-// Fonction de gestion des employés
+// Fonction de gestion des employés - TROISIÈME COMMIT
 void gestionEmployes() {
     cout << "Module de gestion des employés" << endl;
 }
@@ -9,6 +9,6 @@ void gestionEmployes() {
 int main()
 {
     cout << "Hello world!!" << endl;
-    gestionEmployes(); // Appel de la nouvelle fonction
+    gestionEmployes();
     return 0;
 }
